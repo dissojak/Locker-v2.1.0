@@ -1,0 +1,1 @@
+([('locker', '/Users/stoon/Desktop/Locker/dist/locker', 'EXECUTABLE')],)
