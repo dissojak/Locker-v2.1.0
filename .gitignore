@@ -1,6 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# PyInstaller / build files
 build/
+dist/
+*.spec
+
+# DMG temp / staging folders
 dmg_build/
 dmg_temp/
-venv/
-*.spec
-Icon?
+
+# Mac system files
+.DS_Store
