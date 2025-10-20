@@ -1,0 +1,6 @@
+build/
+dmg_build/
+dmg_temp/
+venv/
+*.spec
+Icon?
